@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>测测你的阅读人格 · 书间</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e63;background:#fbf8eb;font:16px/1.65 system-ui,"PingFang SC",sans-serif;--blue:#214bbb;--gold:#ffc655}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:10px;touch-action:manipulation}button:focus-visible{outline:3px solid #ea753f;outline-offset:3px}header,footer,.row{display:flex;align-items:center;justify-content:space-between}header,footer{width:min(91%,940px);margin:auto;font-size:14px}header{border-bottom:1px solid #172e6344;padding:12px 0}header b{font:900 22px serif;letter-spacing:3px}header button{padding:9px 0}footer{border-top:1px solid #172e6344;padding:10px 0;color:#526084}main{margin:auto;width:min(88%,550px);min-height:calc(100svh - 133px);display:grid;align-content:center;padding:32px 0}section{text-align:center;animation:arrive .28s ease-out}@keyframes arrive{from{opacity:.35;transform:translateY(7px)}}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Songti SC","Noto Serif CJK SC",serif;line-height:1.32}h1{font-size:clamp(32px,9.6vw,56px);letter-spacing:.018em}em{font-style:normal;color:var(--blue);background:linear-gradient(transparent 79%,#ffce68 79% 94%,transparent 94%)}.tag{font:bold 13px/2 monospace;letter-spacing:2px;color:var(--blue);margin-bottom:12px}p{margin:13px auto;color:#495b7b}svg{display:block;width:min(100%,420px);margin:5px auto 16px;max-height:38svh}.primary{background:var(--blue);color:white;border-radius:40px;font-weight:650;width:min(100%,340px);padding:15px 26px;box-shadow:0 4px #112e7c;letter-spacing:1px}.primary:active{transform:translateY(3px);box-shadow:none}.small{font-size:14px}.left{text-align:left}h2{font-size:clamp(24px,6vw,32px);margin:24px 0}.choice,article{display:flex;align-items:center;text-align:left;width:100%;margin:13px 0;padding:16px;border:1px solid #b2b9c3;border-radius:16px;gap:13px;background:#fffdf6}.choice b,article b{background:#e7edff;color:var(--blue);border-radius:50%;min-width:34px;line-height:34px;text-align:center}.selected,.choice:active{border-color:var(--blue);background:#e9eeff}@media(hover:hover){.choice:hover{border-color:var(--blue);background:#e9eeff}}.bar{display:flex;gap:5px;margin:10px 0 32px}.bar i{flex:1;border-radius:4px;height:6px;background:#d9dcd9}.bar i.on{background:var(--blue)}article{align-items:start}article p{margin:5px 0 0;font-size:15px}article h3{font-size:19px}article small{font-weight:400;display:block;margin-top:4px}details{padding:12px 0}summary{cursor:pointer}.result h1{font-size:40px}.result svg{height:155px}.result .primary{margin:15px auto}dialog{color:inherit;background:#fffdf6;width:min(90%,440px);border:none;border-radius:20px;padding:26px}dialog::backdrop{background:#0c204e88}textarea{display:block;width:100%;height:118px;font:inherit;margin:12px 0}header span{background:#ffca55;padding:3px 7px;color:#172e63;border-radius:3px;font-size:17px} @media(prefers-reduced-motion:reduce){section{animation:none}}
+</style>
+<header><b><span>冊</span> 书间</b><button onclick="info()">测试说明　ⓘ</button></header><main tabindex="-1" style="outline:none"></main><footer><span>阅读偏好趣味测试</span><button onclick="scrollTo(0,0);document.querySelector('header button').focus()">返回顶部 ↑</button></footer><dialog><div id="message"></div><form method="dialog"><button class="primary">知道了</button></form></dialog>
+<script>
+const art=`<svg viewBox="0 0 420 300" role="img" aria-label="蓝色小猫躲在摊开的书后，身边环绕着星星和太阳"><defs><path id="star" d="M0 -15Q1 -1 12 0Q1 1 0 15Q-1 1 -12 0Q-1 -1 0 -15"/></defs>
+<ellipse cx="210" cy="270" rx="177" ry="13" fill="#e0dfcb"/><circle cx="257" cy="118" r="100" fill="#ffca55"/>
+<g fill="#214bbb"><use href="#star" x="80" y="68"/><use href="#star" x="363" y="107"/><circle cx="102" cy="33" r="3"/><circle cx="385" cy="127" r="3"/></g>
+<g fill="#ee6a3b"><use href="#star" x="44" y="108"/><use href="#star" x="353" y="39"/></g>
+<path d="M300 248Q406 258 385 183Q377 157 364 174Q355 182 366 199Q378 235 299 221" fill="#172e63"/>
+<path d="M107 158 Q96 111 119 90L119 28Q121 19 172 62Q203 54 239 63Q290 19 292 35L292 93Q322 136 291 175Z" fill="#172e63"/>
+<g fill="#f8a487"><path d="M132 49L155 68L132 78M278 52L257 70L279 81"/></g>
+<g fill="#fffbed"><ellipse cx="166" cy="108" rx="23" ry="27"/><ellipse cx="242" cy="108" rx="23" ry="27"/></g>
+<g fill="#172e63"><ellipse cx="173" cy="117" rx="9" ry="14"/><ellipse cx="236" cy="117" rx="9" ry="14"/></g><path d="M198 130h14l-7 7" fill="#ff987c"/>
+<g fill="none" stroke="#172e63" stroke-width="3" stroke-linecap="round"><path d="M126 127l-46 -9m41 20l-44 2m205 -14l46 -13m-43 24l45 -1"/>
+<path d="M35 145L206 176L375 142L347 247L210 274L65 247Z" fill="#214bbb"/>
+<path d="M45 129Q145 120 206 167Q280 115 368 128L340 235Q266 231 210 265Q152 230 73 235Z" fill="#fffdf2"/>
+<path d="M52 115Q129 102 206 162Q269 106 361 114L334 225Q267 214 210 259Q140 216 78 225Z" fill="#fffdf2"/><path d="M206 162L210 259"/>
+<path d="M87 147Q127 146 174 173M92 164Q134 164 175 189M96 181Q139 183 176 205M242 174Q284 143 328 146M242 190Q285 160 323 163M242 206Q281 179 318 180" stroke="#a5b6d5"/>
+<path d="M300 114L283 175L299 166L309 179L322 111Z" fill="#f56b3f" stroke="none"/></g>
+<g fill="#172e63"><rect x="89" y="95" width="51" height="40" rx="20" transform="rotate(11 114 115)"/><rect x="266" y="99" width="49" height="38" rx="20" transform="rotate(-10 290 117)"/></g><path d="M102 126l2 -9m10 12l2 -10m165 14l-2 -10m14 8l-2 -10" stroke="#fffbed" stroke-width="2" stroke-linecap="round"/></svg>`;
+const qs=[
+['走进一家陌生的书店，你先被哪句话吸引？','章鱼眼里的世界是什么样的？','她在十年后收到了自己的来信。','用一张纸理清一周的安排。','随便翻开一页，就有一首小诗。'],
+['列车还有半小时到站，你会怎么读？','追着脚注，查查作者提到的另一件事','接着昨晚的情节，一口气往下读','找到正好能解决手头问题的那一节','随手翻几页，看到哪儿算哪儿'],
+['读到一半有点卡住了，你会怎么做？','找张背景图，弄懂故事发生的年代','再陪主角走一章，看看事情有没有转机','翻到目录，挑对自己有用的部分','先放回床头，等想读的时候再拿起来'],
+['你最可能在哪一页夹上书签？','一个颠覆了我原来想法的解释','两个人终于说出真心话的那一幕','一套我打算明天就试试的步骤','一句恰好写出了今天心情的话'],
+['去图书馆参加活动，你更想选哪场？','带着一个冷知识来交换新发现','跟着朗读声，走进小说里的小城','带着一本书来，现场做出一件东西','在草坪上自由读书，随时加入或离开'],
+['合上一本喜欢的书，接下来呢？','顺着参考书目找下一本','去找同样读过的人聊聊结局','记下一件可以马上改变的小事','把书留在手边，偶尔再翻翻']
+];
+const profiles=[
+['探索型','你喜欢顺着一个问号，走到下一个问号。','给每章留一个问题，先猜答案，再查作者给出的证据。', [['万物简史','比尔·布莱森','从宇宙有多大读起，看看科学家如何测量看不见的距离。'],['乡土中国','费孝通','先读《差序格局》，试着画一画自己的关系圈。'],['昆虫记','法布尔','挑一篇写身边昆虫的，看看作者是怎么观察的。']]],
+['沉浸型','你跟着人物走，合上书后还会惦记他们。','试着在故事的转折处停一下，替主角写一句没说出口的话。',[['活着','余华','留意福贵第一次出场的场景，读完后再回来看看。'],['小王子','圣埃克苏佩里','读到狐狸出场时，想想等待为什么会变得特别。'],['城南旧事','林海音','跟着英子逛一回老北京，留意她没能听懂的大人话。']]],
+['实用型','你读到好点子时，已经在想明天怎么用。','先写下手头的难题，读完只试一个方法，一周后看它有没有用。',[['如何阅读一本书','莫提默·艾德勒、查尔斯·范多伦','先试试检视阅读，用目录判断一本书值不值得精读。'],['金字塔原理','芭芭拉·明托','拿最近一次汇报练习，把最重要的结论放在开头。'],['掌控习惯','詹姆斯·克利尔','选一个小习惯，试着让它的提示更显眼。']]],
+['随性型','你喜欢让书配合今天的心情，翻开哪页都能开始。','在手机备忘录里留几句喜欢的文字，按心情给它们取名字。',[['人间草木','汪曾祺','从一篇写花草或吃食的短文开始，读完出门看看。'],['飞鸟集','泰戈尔','等车时随手读几首，选一句今天最想带走的。'],['朝花夕拾','鲁迅','从《从百草园到三味书屋》开始，想想自己的童年地图。']]]
+];
+const main=document.querySelector('main'),dlg=document.querySelector('dialog'),msg=document.querySelector('#message');
+let ans=[],step=0,shareText='';
+function info(){msg.innerHTML='<h3>这份结果怎么算？</h3><p>每题选最像你的一项，对应偏好加 1 分。最高分决定主类型。并列时，从最后一题往前看，最先遇到的并列类型优先，其他并列偏好也会显示。</p><p>可以返回修改。答案只留在当前页面，刷新后清空。结果仅供选书参考，不是心理测评。</p>';dlg.showModal()}
+function show(html){main.innerHTML='<section>'+html+'</section>';scrollTo(0,0);main.focus({preventScroll:true})}
+function home(){ans=[];step=0;show('<div class="tag">✦　READER QUIZ　✦</div><h1>测测你的<em>阅读人格</em></h1><p>翻开一本书时，你在寻找什么？</p>'+art+'<button class="primary" onclick="question()">开始测试　→</button><p class="small">6 道选择题　·　约 1 分钟　·　收获 3 本荐书</p>')}
+function question(){let q=qs[step];show('<div class="left"><div class="row"><b>第 '+(step+1)+' 题 / 共 6 题</b><button onclick="home()">回到首页</button></div><div class="bar">'+qs.map((_,i)=>'<i class="'+(i<=step?'on':'')+'"></i>').join('')+'</div><h2>'+q[0]+'</h2>'+[0,1,2,3].map((k)=>{let i=(k+step)%4;return '<button class="choice '+(ans[step]===i?'selected':'')+'" onclick="choose('+i+')"><b>'+'ABCD'[k]+'</b>'+q[i+1]+'</button>'}).join('')+'<button onclick="back()">← '+(step?'上一题':'返回封面')+'</button></div>')}
+function back(){if(!step)return home();step--;question()}
+function choose(i){ans[step++]=i;step===6?result():question()}
+function score(a){let s=[0,0,0,0];a.forEach(i=>s[i]++);let ties=s.map((n,i)=>i).filter(i=>s[i]===Math.max(...s));return [a.slice().reverse().find(i=>ties.includes(i)),s,ties]}
+function result(){let [id,s,ties]=score(ans),[name,desc,tip,books]=profiles[id];shareText='我的阅读人格是「'+name+'」。'+desc+'\n我的书单：'+books.map(b=>'《'+b[0]+'》').join('、');
+show('<div class="result"><div class="tag">✦　你的阅读人格　✦</div><h1><em>'+name+'</em></h1>'+art+'<h3>'+desc+'</h3><p>'+tip+'</p><div class="left">'+(ties.length>1?'<p>你也偏向'+ties.filter(i=>i!==id).map(i=>profiles[i][0]).join('、')+'，同分时按最近的选择排列。</p>':'')+'<details><summary>查看我的选择与得分</summary><p>'+s.map((n,i)=>profiles[i][0]+' '+n+' 分').join(' · ')+'</p>'+ans.map((x,i)=>'<p class="small">'+(i+1)+'. '+qs[i][x+1]+'　→ '+profiles[x][0]+'</p>').join('')+'</details><h2>给你的三本书</h2>'+books.map(([title,author,note],i)=>'<article><b>0'+(i+1)+'</b><div><h3>《'+title+'》<small>'+author+'</small></h3><p>'+note+'</p></div></article>').join('')+'</div><button class="primary" onclick="share()">分享我的书单　↗</button><div><button onclick="back()">修改答案</button> · <button onclick="home()">重新测试</button></div></div>')}
+async function share(){if(navigator.share)try{await navigator.share({title:'我的阅读人格',text:shareText});return}catch(e){if(e.name==='AbortError')return}
+msg.innerHTML='<h3>分享我的书单</h3><textarea readonly aria-label="书单"></textarea><button onclick="copyList(this)">复制书单</button>';msg.querySelector('textarea').value=shareText;dlg.showModal()}
+async function copyList(btn){msg.querySelector('textarea').select();try{await navigator.clipboard.writeText(shareText);btn.textContent='已复制'}catch{btn.textContent='请长按文字复制'}}
+home()
+</script></html>
